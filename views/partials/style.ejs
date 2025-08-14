@@ -1,0 +1,184 @@
+<style>
+@media (max-width: 768px) {
+  .blog-cover {
+    height: 250px;
+  }
+}
+
+
+
+:root {
+  --bg-color: #121212;
+  --card-bg: #1e1e1e;
+  --text-color: #e0e0e0;
+  --form-bg: #2a2a2a;
+  --accent-color: #0d6efd;
+  --border-color: #333;
+  --title-color: #ffffff;
+  --link-color: #66aaff;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+a, a:hover {
+  color: var(--link-color);
+  text-decoration: none;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #1a1a1a !important;
+}
+.navbar a {
+  color: var(--text-color) !important;
+}
+.navbar a:hover {
+  color: var(--link-color) !important;
+}
+
+.navbar-brand {
+  font-family: 'Poppins', 'Segoe UI', Roboto, sans-serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--accent-color) !important;
+  letter-spacing: 0.8px;
+}
+
+ .navbar-toggler {
+  border-color: var(--text-color);
+  
+}
+
+.navbar-toggler {
+  padding: 0.25rem 0.75rem;
+}
+
+.navbar-toggler-icon {
+  width: 1.75rem;
+  height: 1.75rem;
+} 
+
+
+
+
+
+
+/* Cards (Blogs, Forms, Auth) */
+.card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 1rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 6px 12px rgba(0,0,0,0.5);
+}
+
+/* Typography */
+.card-title,
+.blog-title {
+  color: var(--title-color);
+  font-weight: 600;
+}
+
+.blog-body,
+.form-label,
+.form-text,
+.comment-card pre {
+  color: var(--text-color);
+}
+
+/* Forms */
+.form-control {
+  background-color: var(--form-bg);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+}
+
+.form-control:focus {
+  background-color: #333;
+  border-color: var(--accent-color);
+  color: var(--text-color);
+  box-shadow: 0 0 0 0.15rem rgba(13, 110, 253, 0.3);
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--accent-color);
+  border-color: var(--accent-color);
+}
+
+.btn-primary:hover {
+  background-color: #0b5ed7;
+}
+
+/* Comments */
+.comment-card {
+  background: #1c1c1c;
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+  border: 1px solid var(--border-color);
+}
+
+/* Auth Page Specific */
+.auth-container {
+  max-width: 420px;
+  margin: auto;
+  padding: 2rem;
+}
+
+.auth-title {
+  color: var(--title-color);
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+/* ==== Add Blog Page Specific ==== */
+.auth-card {
+  padding: 2rem;
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 1rem;
+}
+
+.auth-title {
+  color: var(--title-color);
+}
+
+#liveTitlePreview {
+  color: var(--accent-color);
+  letter-spacing: 0.02em;
+}
+
+#liveImagePreview img {
+  border-radius: 0.5rem;
+  border: 1px solid var(--border-color);
+}
+
+
+/* Blog detail cover image */
+.blog-cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 1rem;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+}
+
+/* Homepage / blog list cover thumbnails */
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+  border-top-left-radius: 1rem;
+  border-top-right-radius: 1rem;
+}
+
+
+
+</style>

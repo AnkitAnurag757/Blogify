@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include("./partials/head") %>
+  <title>Sign In</title>
+  <%- include("./partials/style") %> <!-- This loads our global dark-theme.css -->
+</head>
+<body>
+  <%- include("./partials/nav") %>
+
+  <div class="container py-5 d-flex justify-content-center align-items-center min-vh-100">
+    <div class="card auth-card shadow-lg auth-container w-100" style="max-width: 420px;">
+      <h2 class="auth-title mb-4 text-center">Sign In</h2>
+
+      <form action="/user/signin" method="post">
+        <!-- Email -->
+        <div class="mb-3">
+          <label for="email" class="form-label">Email address</label>
+          <input
+            type="email"
+            name="email"
+            class="form-control"
+            id="email"
+            aria-describedby="emailHelp"
+            required
+          />
+          <div id="emailHelp" class="form-text">
+            We'll never share your email with anyone else.
+          </div>
+        </div>
+
+        <!-- Password -->
+        <div class="mb-4">
+          <label for="password" class="form-label">Password</label>
+          <input
+            type="password"
+            name="password"
+            class="form-control"
+            id="password"
+            required
+          />
+        </div>
+
+        <!-- Submit -->
+        <div class="d-grid">
+          <button type="submit" class="btn btn-primary btn-lg">Submit</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <%- include("./partials/scripts") %>
+</body>
+</html>
