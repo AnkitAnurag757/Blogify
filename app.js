@@ -14,9 +14,11 @@ const blogRouter = require("./routes/blog")
 
 const { checkForAuthenticationCookie } = require("./middlewares/authentication")
 const app = express()
-const PORT = process.env.PORT || 8000
 
-mongoose.connect(process.env.MONGO_URL)
+const PORT = process.env.PORT 
+
+
+mongoose.connect("mongodb+srv://anuragankit01_db_user:0OfyH2mCtDFSTEAO@cluster0.ijtrqdh.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0")
 .then((e) => console.log("mongodb connected")
 )
 
