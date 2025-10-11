@@ -18,7 +18,7 @@ const app = express()
 const PORT = process.env.PORT 
 
 
-mongoose.connect("mongodb+srv://anuragankit01_db_user:0OfyH2mCtDFSTEAO@cluster0.ijtrqdh.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0")
+mongoose.connect(process.env.MONGO_URL)
 .then((e) => console.log("mongodb connected")
 )
 
